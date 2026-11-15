@@ -441,7 +441,7 @@
     // ── Smart CDN / Local Download Link Resolution ──
     (function() {
       const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-      const ghReleaseUrl = 'https://github.com/BA-AkshatJindal/engo-studio/releases/latest/download/ENGO-Studio-Setup.exe';
+      const ghReleaseUrl = 'https://github.com/BA-AkshatJindal/engo.studio/releases/latest/download/ENGO-Studio-Setup.exe';
       const downloadTarget = isLocal ? '/download/engo-studio-setup.exe' : ghReleaseUrl;
 
       document.querySelectorAll('a[href*="engo-studio-setup.exe"]').forEach(a => {
