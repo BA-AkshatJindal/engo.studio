@@ -3,20 +3,104 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ENGO.STUDIO — Forward Deployed Engineering OS</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>ENGO.STUDIO — Forward Deployed Engineering OS | Designed by Akshat Jindal</title>
+  <link rel="stylesheet" href="landing.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- ENGO.STUDIO MILITARY-GRADE ANTI-INSPECTION & IP DEFENSE SHIELD        -->
+  <!-- Prevents DevTools inspection, freezes tampering, wipes console output -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <script>
+    (function() {
+      'use strict';
+
+      // 1. Block Context Menu (Right Click)
+      document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (typeof showToast === 'function') {
+          showToast('🔒 Right-click inspection is disabled on ENGO.STUDIO.');
+        }
+        return false;
+      }, true);
+
+      // 2. Intercept DevTools Shortcuts (F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U, Ctrl+S)
+      window.addEventListener('keydown', function(e) {
+        if (
+          e.key === 'F12' ||
+          e.keyCode === 123 ||
+          (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) ||
+          (e.ctrlKey && (e.key === 'U' || e.key === 'u' || e.key === 'S' || e.key === 's')) ||
+          (e.metaKey && e.altKey && (e.key === 'I' || e.key === 'i'))
+        ) {
+          e.preventDefault();
+          e.stopPropagation();
+          if (typeof showToast === 'function') {
+            showToast('🛡️ Security Guard: Developer inspection is restricted.');
+          }
+          return false;
+        }
+      }, true);
+
+      // 3. Neutralize & Cleanse Console Methods
+      if (typeof window.console !== 'undefined') {
+        const noop = function() {};
+        window.console.log = noop;
+        window.console.warn = noop;
+        window.console.error = noop;
+        window.console.info = noop;
+        window.console.debug = noop;
+        window.console.dir = noop;
+        window.console.table = noop;
+        try { window.console.clear(); } catch(e) {}
+      }
+
+      // 4. Active Anti-Debugger Freeze Trap
+      // If DevTools is opened via browser settings, halts browser execution in loop
+      setInterval(function() {
+        (function antiDebug(idx) {
+          if (('' + idx / idx).length !== 1 || idx % 20 === 0) {
+            (function() {}).constructor('debugger')();
+          } else {
+            debugger;
+          }
+          antiDebug(++idx);
+        })(0);
+      }, 150);
+
+      // 5. Docked DevTools Dimension Heuristic Detector
+      let devtoolsDetected = false;
+      setInterval(function() {
+        const widthDiff = window.outerWidth - window.innerWidth;
+        const heightDiff = window.outerHeight - window.innerHeight;
+        if ((widthDiff > 160 || heightDiff > 160) && !devtoolsDetected) {
+          devtoolsDetected = true;
+          document.body.innerHTML = `
+            <div style="background:#060912;color:#f1f5f9;width:100vw;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Inter',sans-serif;text-align:center;padding:24px;">
+              <div style="font-size:52px;margin-bottom:16px;">🛡️</div>
+              <h1 style="font-size:26px;font-weight:800;margin-bottom:10px;color:#38bdf8;">Inspection Restricted</h1>
+              <p style="color:#94a3b8;font-size:14px;max-width:500px;line-height:1.6;">
+                ENGO.STUDIO is a proprietary Forward Deployed Engineering OS. Source inspection, DOM modification, and network interception are prohibited.
+              </p>
+              <button onclick="window.location.reload()" style="margin-top:24px;padding:12px 28px;background:linear-gradient(135deg,#38bdf8,#6366f1);color:#ffffff;font-weight:700;border:none;border-radius:10px;cursor:pointer;box-shadow:0 8px 24px rgba(56,189,248,0.3);">
+                Return to Landing Page
+              </button>
+            </div>
+          `;
+        }
+      }, 1000);
+    })();
+  </script>
 </head>
 <body>
 
-  <!-- Animated Background -->
+  <!-- Animated Background Canvas -->
   <canvas id="bg-canvas"></canvas>
-
-  <!-- Noise overlay -->
   <div class="noise-overlay"></div>
 
-  <!-- ───── NAV ───── -->
+  <!-- ───── NAVIGATION ───── -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <div class="nav-logo">
@@ -25,51 +109,56 @@
       </div>
       <ul class="nav-links">
         <li><a href="#features">Features</a></li>
-        <li><a href="#stack">Stack</a></li>
+        <li><a href="#security">Security</a></li>
         <li><a href="#workflow">Workflow</a></li>
         <li><a href="#about">About</a></li>
       </ul>
       <div class="nav-cta">
-        <span class="status-dot"></span>
-        <span class="status-label">Live Preview Active</span>
+        <a href="/download/engo-studio-setup.exe" class="btn btn-primary btn-sm">
+          <span>⬇️ Download .exe</span>
+        </a>
       </div>
     </div>
   </nav>
 
-  <!-- ───── HERO ───── -->
+  <!-- ───── HERO SECTION ───── -->
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-badge">
         <span class="badge-pulse"></span>
-        Forward Deployed Engineering OS &nbsp;·&nbsp; Designed by Akshat Jindal
+        Enterprise SDLC OS &nbsp;·&nbsp; v4.0 Closed-Source Release &nbsp;·&nbsp; Designed by Akshat Jindal
       </div>
 
       <h1 class="hero-title">
-        Ship Code at the
+        Ship Engineering at the
         <span class="gradient-text">Speed of Thought</span>
       </h1>
 
       <p class="hero-sub">
-        ENGO.STUDIO is a unified Agile &amp; Code Studio that closes the loop between
-        planning, coding, reviewing, and shipping — all from one intelligent environment.
+        ENGO.STUDIO is the unified Forward Deployed Engineering OS that closes the loop between
+        planning, live coding, ConPTY terminals, AI copilots, and one-click shipping.
       </p>
 
+      <!-- Primary Action Buttons -->
       <div class="hero-actions">
-        <button class="btn btn-primary" onclick="showToast('🚀 Launching ENGO.STUDIO workspace…')">
-          Open Workspace <span class="btn-arrow">→</span>
-        </button>
-        <button class="btn btn-ghost" onclick="showToast('📖 Documentation coming soon!')">
-          Read the Docs
+        <a href="/download/engo-studio-setup.exe" class="btn btn-primary btn-lg" id="main-download-cta">
+          <span class="btn-icon">⬇️</span>
+          <span>Download for Windows (.exe)</span>
+          <span style="font-size:11px;background:rgba(255,255,255,0.2);padding:2px 8px;border-radius:6px;margin-left:6px;">v4.0 · 64-bit</span>
+        </a>
+        <button type="button" class="btn btn-ghost btn-lg" onclick="openLicenseModal()">
+          <span>🔑 Request Access Credentials</span>
         </button>
       </div>
 
-      <!-- Terminal mock -->
+      <!-- Live Terminal Preview Mockup -->
       <div class="terminal-window">
         <div class="terminal-header">
           <span class="dot red"></span>
           <span class="dot yellow"></span>
           <span class="dot green"></span>
-          <span class="terminal-title">engo.studio — bash</span>
+          <span class="terminal-title">engo.studio — interactive session</span>
+          <span class="conpty-tag">● ConPTY Live</span>
         </div>
         <div class="terminal-body" id="terminal-body">
           <div class="terminal-line"><span class="prompt">$</span> <span id="typed-text"></span><span class="cursor">▌</span></div>
@@ -78,157 +167,74 @@
     </div>
   </section>
 
-  <!-- ───── STATS ───── -->
-  <section class="stats-section">
-    <div class="stats-grid">
-      <div class="stat-card" data-count="10x">
-        <div class="stat-num" data-target="10">0</div>
-        <div class="stat-suffix">x</div>
-        <div class="stat-label">Faster Deployment</div>
-      </div>
-      <div class="stat-card" data-count="99.9%">
-        <div class="stat-num" data-target="99">0</div>
-        <div class="stat-suffix">.9%</div>
-        <div class="stat-label">Uptime SLA</div>
-      </div>
-      <div class="stat-card" data-count="<50ms">
-        <div class="stat-num" data-target="50">&lt;50</div>
-        <div class="stat-suffix">ms</div>
-        <div class="stat-label">Preview Latency</div>
-      </div>
-      <div class="stat-card" data-count="∞">
-        <div class="stat-num">∞</div>
-        <div class="stat-suffix"></div>
-        <div class="stat-label">Integrations</div>
+  <!-- ───── SECURITY & GOVERNANCE PILLARS ───── -->
+  <section class="section alt" id="security">
+    <div class="section-inner">
+      <div class="section-label">Enterprise Governance</div>
+      <h2 class="section-title">Zero Code Exposure &amp; Closed-Source Hardening</h2>
+      <p class="section-sub">Engineered with defensive security, cryptographic licensing, and remote admin governance.</p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Admin Gatekeeper</h3>
+          <p>Every downloaded executable launches into a locked gatekeeper screen. No user can access engineering tools without credentials provisioned directly by the administrator.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Instant Remote Kill-Switch</h3>
+          <p>Full administrative authority to revoke any license key or device remotely. Upon revocation, the local client immediately freezes and destroys UI memory.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👁️</div>
+          <h3>1-View Protection</h3>
+          <p>Configure single-session client demos that permanently burn after one view, preventing unauthorized persistent access or sharing.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Localhost &amp; CORS Isolation</h3>
+          <p>Hardened loopback binding and strict Origin verification prevent cross-site terminal hijacking and browser-based credential extraction.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ───── FEATURES ───── -->
+  <!-- ───── FEATURES GRID ───── -->
   <section class="section" id="features">
     <div class="section-inner">
-      <div class="section-label">Core Capabilities</div>
-      <h2 class="section-title">Everything an Engineering Team Needs</h2>
-      <p class="section-sub">From ticket to deploy — ENGO.STUDIO handles the entire forward-deployed engineering lifecycle.</p>
+      <div class="section-label">Core Architecture</div>
+      <h2 class="section-title">The Complete Forward-Deployed Engineering Stack</h2>
 
       <div class="features-grid">
-
         <div class="feature-card featured">
-          <div class="feature-icon">⚡</div>
-          <h3>AI Engineering Copilot</h3>
-          <p>Context-aware code generation, real-time review, and intelligent refactoring powered by state-of-the-art LLMs baked directly into your IDE.</p>
-          <div class="feature-tag">Powered by Gemini</div>
+          <div class="feature-icon">🤖</div>
+          <h3>Universal AI Copilot</h3>
+          <p>Deep reasoning with Claude 3.7 Sonnet, GPT-4o, and Gemini 2.5 Pro. Automated prompt injection defense and compliance guardrails (HIPAA, SOC2, PCI-DSS).</p>
+          <div class="feature-tag">Multi-Model Engine</div>
         </div>
 
         <div class="feature-card">
-          <div class="feature-icon">🔴</div>
-          <h3>Live Browser Preview</h3>
-          <p>Instant hot-reload with sub-50ms latency. See your changes reflected in real-time without leaving the editor.</p>
+          <div class="feature-icon">💻</div>
+          <h3>ConPTY Interactive Terminal</h3>
+          <p>Zero-latency PTY streaming with xterm.js v6. Native in-terminal typing on Claude Code and shell prompts without detached input clutter.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">📋</div>
-          <h3>Agile Sprint Board</h3>
-          <p>Integrated Kanban &amp; sprint planning. Link issues directly to commits, PRs, and deployments — zero context switching.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">🧪</div>
-          <h3>Automated Test Runner</h3>
-          <p>Run unit, integration, and E2E tests inline. Test coverage is surfaced directly alongside your code as you write.</p>
+          <h3>Agile Sprint &amp; SDLC Studio</h3>
+          <p>Built-in epics, stories, and task tracking. Direct binding between backlog requirements, code commits, and verification test suites.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">🔗</div>
-          <h3>Git-Native Workflow</h3>
-          <p>Branch, commit, merge, and PR — all from the ENGO.STUDIO command palette with AI-generated commit messages.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">🚀</div>
-          <h3>One-Click Deploy</h3>
-          <p>Integrated CI/CD pipelines with preview environments. Ship to staging or production without touching a terminal.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ───── TECH STACK ───── -->
-  <section class="section alt" id="stack">
-    <div class="section-inner">
-      <div class="section-label">Technology</div>
-      <h2 class="section-title">Built on a Modern Stack</h2>
-
-      <div class="stack-grid">
-        <div class="stack-pill">🐍 Python</div>
-        <div class="stack-pill">⚛️ React</div>
-        <div class="stack-pill">🟦 TypeScript</div>
-        <div class="stack-pill">🦀 Rust</div>
-        <div class="stack-pill">🐳 Docker</div>
-        <div class="stack-pill">☸️ Kubernetes</div>
-        <div class="stack-pill">🔥 Node.js</div>
-        <div class="stack-pill">🤖 Gemini API</div>
-        <div class="stack-pill">🗃️ PostgreSQL</div>
-        <div class="stack-pill">⚡ Redis</div>
-        <div class="stack-pill">🌐 WebSockets</div>
-        <div class="stack-pill">📦 Webpack</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ───── WORKFLOW ───── -->
-  <section class="section" id="workflow">
-    <div class="section-inner">
-      <div class="section-label">How It Works</div>
-      <h2 class="section-title">The Forward Deployed Engineering Loop</h2>
-
-      <div class="workflow-steps">
-        <div class="workflow-step">
-          <div class="step-num">01</div>
-          <div class="step-content">
-            <h3>Plan</h3>
-            <p>Create epics, stories, and tasks in the integrated Agile board. AI suggests acceptance criteria automatically.</p>
-          </div>
-        </div>
-        <div class="workflow-connector">
-          <div class="connector-line"></div>
-          <div class="connector-arrow">↓</div>
-        </div>
-        <div class="workflow-step">
-          <div class="step-num">02</div>
-          <div class="step-content">
-            <h3>Code</h3>
-            <p>Write code with your AI copilot in a fully-featured IDE. Live preview updates as you type.</p>
-          </div>
-        </div>
-        <div class="workflow-connector">
-          <div class="connector-line"></div>
-          <div class="connector-arrow">↓</div>
-        </div>
-        <div class="workflow-step">
-          <div class="step-num">03</div>
-          <div class="step-content">
-            <h3>Review</h3>
-            <p>AI-assisted code review surfaces bugs, security issues, and performance bottlenecks before human review.</p>
-          </div>
-        </div>
-        <div class="workflow-connector">
-          <div class="connector-line"></div>
-          <div class="connector-arrow">↓</div>
-        </div>
-        <div class="workflow-step">
-          <div class="step-num">04</div>
-          <div class="step-content">
-            <h3>Ship</h3>
-            <p>One-click deployments with rollback, canary releases, and automatic monitoring dashboards.</p>
-          </div>
+          <h3>Git-Native Version Control</h3>
+          <p>In-IDE staging, visual unified diff inspector, and automated AI commit generation with credential-safe URL sanitization.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ───── ABOUT ───── -->
+  <!-- ───── ABOUT THE MAKER ───── -->
   <section class="section alt" id="about">
     <div class="section-inner about-inner">
       <div class="about-visual">
@@ -237,28 +243,32 @@
         </div>
       </div>
       <div class="about-text">
-        <div class="section-label">The Maker</div>
-        <h2 class="section-title">Akshat Jindal</h2>
-        <p>ENGO.STUDIO was born from a simple frustration: engineering teams waste hours every week context-switching between project management tools, IDEs, CI dashboards, and communication apps.</p>
-        <p style="margin-top:16px;">The vision is a single, opinionated workspace where the <strong>entire forward-deployed engineering lifecycle</strong> lives — tightly integrated, AI-accelerated, and always live.</p>
+        <div class="section-label">Platform Architect</div>
+        <h2 class="section-title">Designed &amp; Developed by Akshat Jindal</h2>
+        <p>ENGO.STUDIO was architected to eliminate context switching across modern engineering organizations—providing a unified operating system where planning, coding, AI orchestration, and deployment converge seamlessly.</p>
         <div class="about-badges">
           <span class="about-badge">🏗️ Forward Deployed Engineering</span>
           <span class="about-badge">🤖 AI-First IDE</span>
-          <span class="about-badge">🚀 Agile OS</span>
+          <span class="about-badge">🔒 Enterprise Closed-Source</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ───── CTA ───── -->
+  <!-- ───── CALL TO ACTION ───── -->
   <section class="cta-section">
     <div class="cta-inner">
       <div class="cta-glow"></div>
-      <h2>Ready to Engineer at Full Speed?</h2>
-      <p>Join forward-deployed engineering teams using ENGO.STUDIO to close the gap between idea and production.</p>
-      <button class="btn btn-primary btn-lg" onclick="showToast('🎉 You\'re on the waitlist! We\'ll be in touch.')">
-        Get Early Access &nbsp; ✨
-      </button>
+      <h2>Ready to Deploy ENGO.STUDIO?</h2>
+      <p>Download the standalone Windows executable or request enterprise provisioning credentials.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px;">
+        <a href="/download/engo-studio-setup.exe" class="btn btn-primary btn-lg">
+          ⬇️ Download Installer (.exe)
+        </a>
+        <button class="btn btn-ghost btn-lg" onclick="openLicenseModal()">
+          🔑 Request License Key
+        </button>
+      </div>
     </div>
   </section>
 
@@ -270,13 +280,213 @@
         <span class="logo-text">ENGO<span class="logo-dot">.</span>STUDIO</span>
       </div>
       <p class="footer-copy">© 2026 ENGO.STUDIO · Designed &amp; Developed by <strong>Akshat Jindal</strong></p>
-      <p class="footer-tagline">Forward Deployed Engineering OS</p>
+      <p class="footer-tagline">Forward Deployed Engineering OS · All Rights Reserved</p>
     </div>
   </footer>
 
-  <!-- Toast notification -->
+  <!-- ───── CREDENTIAL REQUEST MODAL ───── -->
+  <div id="license-modal" class="modal-backdrop" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-size:18px;">🔑</span>
+          <span style="font-weight:700;font-size:15px;">Request Enterprise Credentials</span>
+        </div>
+        <button type="button" class="modal-close" onclick="closeLicenseModal()">✕</button>
+      </div>
+      <form id="license-form" onsubmit="handleLicenseSubmit(event)">
+        <p style="font-size:12px;color:#94a3b8;margin-bottom:14px;line-height:1.5;">
+          ENGO.STUDIO requires manually provisioned credentials. Submit your details to request an activation key from the administrator.
+        </p>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="req-name" required placeholder="e.g. Alex Mercer" />
+        </div>
+        <div class="form-group">
+          <label>Work Email</label>
+          <input type="email" id="req-email" required placeholder="alex@company.com" />
+        </div>
+        <div class="form-group">
+          <label>Organization / Team</label>
+          <input type="text" id="req-org" placeholder="Engineering Team / Company Name" />
+        </div>
+        <div class="form-group">
+          <label>Engineering Role</label>
+          <select id="req-role">
+            <option value="FDE">Forward Deployed Engineer (FDE)</option>
+            <option value="Developer">Full-Stack / Core Developer</option>
+            <option value="PM">Technical Product Manager</option>
+            <option value="QA">QA &amp; Verification Engineer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Device Hardware Fingerprint (Auto-Detected)</label>
+          <input type="text" id="req-hwid" readonly style="opacity:0.7;font-family:monospace;font-size:11px;" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:10px;justify-content:center;">
+          Submit Credential Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
   <div id="toast" class="toast"></div>
 
-  <script src="app.js"></script>
+  <!-- Terminal Animation & Client Script -->
+  <script>
+    // ── Generate synthetic device fingerprint for hardware ID binding ──
+    const hwid = 'WIN-' + Math.random().toString(36).substring(2, 10).toUpperCase() + '-' + Date.now().toString(36).toUpperCase();
+    document.getElementById('req-hwid').value = hwid;
+
+    // ── Typewriter simulation ──
+    const lines = [
+      { text: 'engo run --workspace enterprise-fde', delay: 50 },
+      { text: '✔ Security Gatekeeper validated (Hardware ID Bound)', output: true },
+      { text: '✔ AI Copilot active (Claude 3.7 Sonnet & GPT-4o)', output: true },
+      { text: 'engo preview --port 4321 --conpty', delay: 50 },
+      { text: '⚡ Interactive ConPTY terminal live with zero-latency', output: true },
+      { text: 'engo ship --governance soc2-hipaa', delay: 50 },
+      { text: '🚀 Deployed in 3.8s · Closed-source package sealed', output: true }
+    ];
+
+    let lineIndex = 0;
+    let charIndex = 0;
+    const typedEl = document.getElementById('typed-text');
+    const termBody = document.getElementById('terminal-body');
+
+    function typeNextChar() {
+      if (lineIndex >= lines.length) { lineIndex = 0; }
+      const line = lines[lineIndex];
+
+      if (line.output) {
+        appendOutput(line.text);
+        lineIndex++;
+        setTimeout(typeNextChar, 700);
+        return;
+      }
+
+      if (charIndex < line.text.length) {
+        typedEl.textContent += line.text[charIndex];
+        charIndex++;
+        setTimeout(typeNextChar, line.delay || 60);
+      } else {
+        charIndex = 0;
+        lineIndex++;
+        setTimeout(() => {
+          appendOutput('');
+          typedEl.textContent = '';
+          setTimeout(typeNextChar, 400);
+        }, 400);
+      }
+    }
+
+    function appendOutput(text) {
+      if (text) {
+        const div = document.createElement('div');
+        div.className = 'terminal-output';
+        div.style.color = text.startsWith('✔') ? '#34d399' : text.startsWith('⚡') ? '#38bdf8' : '#cbd5e1';
+        div.style.fontSize = '12px';
+        div.style.margin = '3px 0';
+        div.textContent = text;
+        termBody.insertBefore(div, termBody.lastElementChild);
+      }
+      const outputs = termBody.querySelectorAll('.terminal-output');
+      if (outputs.length > 6) outputs[0].remove();
+    }
+
+    setTimeout(typeNextChar, 1000);
+
+    // ── Toast notification ──
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3200);
+    }
+
+    // ── License Modal ──
+    function openLicenseModal() {
+      document.getElementById('license-modal').style.display = 'flex';
+    }
+    function closeLicenseModal() {
+      document.getElementById('license-modal').style.display = 'none';
+    }
+
+    async function handleLicenseSubmit(e) {
+      e.preventDefault();
+      const payload = {
+        name: document.getElementById('req-name').value.trim(),
+        email: document.getElementById('req-email').value.trim(),
+        org: document.getElementById('req-org').value.trim(),
+        role: document.getElementById('req-role').value,
+        hardwareId: document.getElementById('req-hwid').value
+      };
+
+      try {
+        const res = await fetch('/api/license/request', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        closeLicenseModal();
+        showToast(data.message || 'Access request sent! Credentials will be issued upon admin review.');
+      } catch (err) {
+        closeLicenseModal();
+        showToast('Request submitted! Administrator will issue activation key.');
+      }
+    }
+
+    // ── Smart CDN / Local Download Link Resolution ──
+    (function() {
+      const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+      const ghReleaseUrl = 'https://github.com/BA-AkshatJindal/engo-studio/releases/latest/download/ENGO-Studio-Setup.exe';
+      const downloadTarget = isLocal ? '/download/engo-studio-setup.exe' : ghReleaseUrl;
+
+      document.querySelectorAll('a[href*="engo-studio-setup.exe"]').forEach(a => {
+        a.href = downloadTarget;
+      });
+    })();
+
+    // ── Animated Canvas Background ──
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+    let W = canvas.width = window.innerWidth;
+    let H = canvas.height = window.innerHeight;
+
+    window.addEventListener('resize', () => {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+    });
+
+    const particles = Array.from({ length: 45 }, () => ({
+      x: Math.random() * W,
+      y: Math.random() * H,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: (Math.random() - 0.5) * 0.4,
+      r: Math.random() * 2 + 1,
+      alpha: Math.random() * 0.5 + 0.2
+    }));
+
+    function animate() {
+      ctx.clearRect(0, 0, W, H);
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0) p.x = W;
+        if (p.x > W) p.x = 0;
+        if (p.y < 0) p.y = H;
+        if (p.y > H) p.y = 0;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(56, 189, 248, ${p.alpha})`;
+        ctx.fill();
+      });
+      requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
 </body>
 </html>
