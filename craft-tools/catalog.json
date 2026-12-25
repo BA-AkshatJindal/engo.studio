@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "owner": "BA-AkshatJindal",
+  "upstreamOwner": "storytold",
+  "license": "MIT OR Apache-2.0",
+  "note": "All tool source code stays on GitHub (0 MB on local Mac). ENGO.STUDIO downloads only the ready-made CLI binary you need on demand.",
+  "coreLibraries": [
+    {
+      "id": "craft-libs",
+      "fork": "https://github.com/BA-AkshatJindal/craft-libs",
+      "upstream": "https://github.com/storytold/craft-libs",
+      "license": "MIT OR Apache-2.0",
+      "role": "180+ shared pure-Rust file format crates (PDF, DOCX, XLSX, PPTX, SVG, CSV, Markdown, HTML, RTF, Audio, Video, Lottie, ZIP, Sniff, MCP)"
+    },
+    {
+      "id": "craft-ai-integrations",
+      "fork": "https://github.com/BA-AkshatJindal/craft-ai-integrations",
+      "upstream": "https://github.com/storytold/craft-ai-integrations",
+      "license": "MIT OR Apache-2.0",
+      "role": "Unified 4-tool MCP gateway pattern (craft-ai-mcp)"
+    }
+  ],
+  "packs": [
+    {
+      "id": "office",
+      "name": "Office & Documents",
+      "tools": [
+        { "id": "pdfcraft", "binary": "pdfcraft-cli", "fork": "https://github.com/BA-AkshatJindal/pdfcraft", "upstream": "https://github.com/storytold/pdfcraft", "formats": ["pdf", "png", "txt", "json"] },
+        { "id": "wordcraft", "binary": "wordcraft-cli", "fork": "https://github.com/BA-AkshatJindal/wordcraft", "upstream": "https://github.com/storytold/wordcraft", "formats": ["docx", "pdf", "odt", "rtf", "html", "md", "tex", "txt", "png"] },
+        { "id": "gridcraft", "binary": "gridcraft-cli", "fork": "https://github.com/BA-AkshatJindal/gridcraft", "upstream": "https://github.com/storytold/gridcraft", "formats": ["xlsx", "xlsm", "xls", "xlsb", "ods", "csv", "tsv", "json", "html"] },
+        { "id": "deckcraft", "binary": "deckcraft-cli", "fork": "https://github.com/BA-AkshatJindal/deckcraft", "upstream": "https://github.com/storytold/deckcraft", "formats": ["pptx", "deckcraft", "pdf", "png", "jpg", "gif", "txt", "md"] }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Graphics, Vector & UI",
+      "tools": [
+        { "id": "photocraft", "binary": "photocraft-cli", "fork": "https://github.com/BA-AkshatJindal/photocraft", "upstream": "https://github.com/storytold/photocraft", "formats": ["psd", "psb", "png", "jpg", "webp", "tiff"] },
+        { "id": "vectorcraft", "binary": "vectorcraft-cli", "fork": "https://github.com/BA-AkshatJindal/vectorcraft", "upstream": "https://github.com/storytold/vectorcraft", "formats": ["vectorcraft", "svg", "pdf", "eps", "png"] },
+        { "id": "designcraft", "binary": "designcraft-cli", "fork": "https://github.com/BA-AkshatJindal/designcraft", "upstream": "https://github.com/storytold/designcraft", "formats": ["designcraft", "idml", "pdf", "png"] },
+        { "id": "lightcraft", "binary": "lightcraft-cli", "fork": "https://github.com/BA-AkshatJindal/lightcraft", "upstream": "https://github.com/storytold/lightcraft", "formats": ["dng", "cr2", "nef", "arw", "jpg", "png", "tiff"] },
+        { "id": "figcraft", "binary": "figcraft-cli", "fork": "https://github.com/BA-AkshatJindal/figcraft", "upstream": "https://github.com/storytold/figcraft", "formats": ["fig", "figcraft", "svg", "png", "pdf"] }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Video, Motion & Audio",
+      "tools": [
+        { "id": "filmcraft", "binary": "filmcraft-cli", "fork": "https://github.com/BA-AkshatJindal/filmcraft", "upstream": "https://github.com/storytold/filmcraft", "formats": ["mp4", "mov", "mkv", "webm"] },
+        { "id": "effectcraft", "binary": "effectcraft-cli", "fork": "https://github.com/BA-AkshatJindal/effectcraft", "upstream": "https://github.com/storytold/effectcraft", "formats": ["ecproj", "aep", "mp4", "png", "gif"] },
+        { "id": "soundcraft", "binary": "soundcraft-cli", "fork": "https://github.com/BA-AkshatJindal/soundcraft", "upstream": "https://github.com/storytold/soundcraft", "formats": ["wav", "flac", "mp3", "aac", "ogg", "m4a"] },
+        { "id": "anicraft", "binary": "anicraft-cli", "fork": "https://github.com/BA-AkshatJindal/anicraft", "upstream": "https://github.com/storytold/anicraft", "formats": ["anicraft", "svg", "lottie", "gif", "mp4", "png"] }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "CAD, 3D & Fabrication",
+      "tools": [
+        { "id": "cadcraft", "binary": "cadcraft-cli", "fork": "https://github.com/BA-AkshatJindal/cadcraft", "upstream": "https://github.com/storytold/cadcraft", "formats": ["dxf", "dwg", "svg", "pdf", "png"] },
+        { "id": "texturecraft", "binary": "texturecraft-cli", "fork": "https://github.com/BA-AkshatJindal/texturecraft", "upstream": "https://github.com/storytold/texturecraft", "formats": ["obj", "gltf", "glb", "tcraft", "png", "exr"] },
+        { "id": "materialcraft", "binary": "materialcraft-cli", "fork": "https://github.com/BA-AkshatJindal/materialcraft", "upstream": "https://github.com/storytold/materialcraft", "formats": ["mcmat", "sbs", "materialx", "png", "exr"] },
+        { "id": "stencilcraft", "binary": "stencilcraft-cli", "fork": "https://github.com/BA-AkshatJindal/stencilcraft", "upstream": "https://github.com/storytold/stencilcraft", "formats": ["svg", "dxf", "scraft", "gcode", "pdf"] }
+      ]
+    }
+  ]
+}
