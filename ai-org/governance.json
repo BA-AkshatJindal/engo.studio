@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "policyName": "ENGO.STUDIO Default AI Organization Policy",
+  "sources": [
+    "https://github.com/systempromptio/awesome-ai-agent-governance",
+    "https://github.com/jitu028/awesome-agentic-ai-governance",
+    "https://github.com/agentrust-io/awesome-ai-governance",
+    "https://github.com/Myr-Aya/awesome-ai-governance"
+  ],
+  "filesystem": {
+    "workspaceOnly": true,
+    "enforcedBy": "engo_fs::WorkspaceSandbox",
+    "blockParentTraversal": true
+  },
+  "toolExecution": {
+    "useAllowlistedSubcommands": true,
+    "maxConcurrentHeavyJobs": 2,
+    "maxWarmMcpWorkers": 3,
+    "idleWorkerTimeoutSecs": 300,
+    "defaultCommandTimeoutSecs": 120,
+    "maxCommandTimeoutSecs": 600,
+    "gatewayEndpoint": "/api/craft/gateway"
+  },
+  "humanApprovalRequired": [
+    "delete_user_files",
+    "force_push_git",
+    "install_new_software",
+    "modify_ssh_or_shell",
+    "privileged_or_sudo_commands",
+    "external_publish_or_deploy"
+  ],
+  "secrets": {
+    "neverLogOrCommitTokens": true,
+    "excludeFiles": [".zenith_*.json", ".env", "*.key", "*.pem"]
+  },
+  "audit": {
+    "endpoint": "/api/compliance/audit-log",
+    "logRoleSelection": true,
+    "logToolCalls": true,
+    "logApprovalDecisions": true
+  }
+}

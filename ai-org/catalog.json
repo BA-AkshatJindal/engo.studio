@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "source": {
+    "upstream": "https://github.com/joyozhang333-lgtm/awesome-ai-organization",
+    "fork": "https://github.com/BA-AkshatJindal/awesome-ai-organization",
+    "license": "CC0-1.0"
+  },
+  "roles": [
+    {
+      "id": "ai-code-reviewer",
+      "name": "AI Code Reviewer",
+      "department": "engineering",
+      "file": "roles/ai-code-reviewer.md",
+      "craftTools": ["pdfcraft", "wordcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Reviews pull requests and diffs for bugs, security risks, and maintainability."
+    },
+    {
+      "id": "ai-content-writer",
+      "name": "AI Content Writer",
+      "department": "marketing",
+      "file": "roles/ai-content-writer.md",
+      "craftTools": ["wordcraft", "pdfcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Drafts articles, docs, and briefs and exports DOCX, PDF, HTML, or Markdown."
+    },
+    {
+      "id": "ai-customer-support",
+      "name": "AI Customer Support",
+      "department": "customer-support",
+      "file": "roles/ai-customer-support.md",
+      "craftTools": ["wordcraft", "pdfcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Handles customer inquiries, drafts replies, and prepares help documents."
+    },
+    {
+      "id": "ai-data-analyst",
+      "name": "AI Data Analyst",
+      "department": "operations",
+      "file": "roles/ai-data-analyst.md",
+      "craftTools": ["gridcraft", "pdfcraft", "deckcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Evaluates formulas, converts spreadsheets and CSV files, and generates report decks."
+    },
+    {
+      "id": "ai-project-manager",
+      "name": "AI Project Manager",
+      "department": "product",
+      "file": "roles/ai-project-manager.md",
+      "craftTools": ["wordcraft", "pdfcraft", "deckcraft", "gridcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Tracks milestones, PRDs, status sheets, and slide updates across teams."
+    },
+    {
+      "id": "ai-security-auditor",
+      "name": "AI Security Auditor",
+      "department": "engineering",
+      "file": "roles/ai-security-auditor.md",
+      "craftTools": ["pdfcraft", "wordcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Checks code, dependencies, and policies and exports compliance reports."
+    },
+    {
+      "id": "ai-social-media-manager",
+      "name": "AI Social Media Manager",
+      "department": "marketing",
+      "file": "roles/ai-social-media-manager.md",
+      "craftTools": ["deckcraft", "photocraft", "vectorcraft", "wordcraft"],
+      "allowedGatewayActions": ["list_apps", "find_tools", "describe_tool", "call_tool"],
+      "summary": "Plans posts, schedules campaigns, and prepares slides, images, and vector graphics."
+    }
+  ],
+  "departments": [
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "file": "departments/engineering.md",
+      "roles": ["ai-code-reviewer", "ai-security-auditor"],
+      "craftTools": ["pdfcraft", "wordcraft"]
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "file": "departments/product.md",
+      "roles": ["ai-project-manager"],
+      "craftTools": ["wordcraft", "pdfcraft", "deckcraft", "gridcraft"]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "file": "departments/marketing.md",
+      "roles": ["ai-content-writer", "ai-social-media-manager"],
+      "craftTools": ["wordcraft", "deckcraft", "photocraft", "vectorcraft"]
+    },
+    {
+      "id": "customer-support",
+      "name": "Customer Support",
+      "file": "departments/customer-support.md",
+      "roles": ["ai-customer-support"],
+      "craftTools": ["wordcraft", "pdfcraft"]
+    },
+    {
+      "id": "operations",
+      "name": "Operations",
+      "file": "departments/operations.md",
+      "roles": ["ai-data-analyst"],
+      "craftTools": ["gridcraft", "pdfcraft", "deckcraft"]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "software-development-workflow",
+      "name": "Software Development Workflow",
+      "file": "workflows/software-development-workflow.md",
+      "roles": ["ai-project-manager", "ai-code-reviewer", "ai-security-auditor"],
+      "craftTools": ["wordcraft", "pdfcraft"]
+    },
+    {
+      "id": "code-review-workflow",
+      "name": "Code Review Workflow",
+      "file": "workflows/code-review-workflow.md",
+      "roles": ["ai-security-auditor", "ai-code-reviewer"],
+      "craftTools": ["pdfcraft", "wordcraft"]
+    },
+    {
+      "id": "content-creation-pipeline",
+      "name": "Content Creation Pipeline",
+      "file": "workflows/content-creation-pipeline.md",
+      "roles": ["ai-content-writer", "ai-social-media-manager"],
+      "craftTools": ["wordcraft", "pdfcraft", "deckcraft", "photocraft", "vectorcraft"]
+    },
+    {
+      "id": "social-media-workflow",
+      "name": "Social Media Workflow",
+      "file": "workflows/social-media-workflow.md",
+      "roles": ["ai-social-media-manager", "ai-content-writer"],
+      "craftTools": ["deckcraft", "photocraft", "vectorcraft", "wordcraft"]
+    },
+    {
+      "id": "incident-response-workflow",
+      "name": "Incident Response Workflow",
+      "file": "workflows/incident-response-workflow.md",
+      "roles": ["ai-code-reviewer", "ai-security-auditor", "ai-project-manager"],
+      "craftTools": ["wordcraft", "pdfcraft"]
+    }
+  ]
+}
